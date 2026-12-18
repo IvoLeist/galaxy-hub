@@ -9,7 +9,7 @@ tease: "A technical review of pretrained models, Galaxy-ML modernisation, model 
 contributions:
   authorship:
     - anuprulez
-    - ivoleist
+    - IvoLeist
   funding:
     - uni-freiburg
     - deNBI
